@@ -3,8 +3,8 @@
     "version": "1.0.0",
     "description": "Sample API Scripts for Sigma's REST API",
     "dependencies": {
-      "axios": "^0.35.0",
-      "dotenv": "^16.0.0"
+      "axios": "^1.21.1",
+      "dotenv": "^18.0.10"
     }
   }
   
