@@ -36,6 +36,13 @@ regex = '''([A-Za-z0-9._%+-]+@sigmacomputing\.com)'''
 keywords = ["@sigmacomputing.com"]
 confidence = "medium"
 
+# The public vulnerability-reporting address is intentionally published in
+# SECURITY.md. The exception is limited to that file and that one address.
+[[rules.allowlists]]
+condition = "AND"
+paths = ['''(^|/)SECURITY\.md$''']
+regexes = ['''security@sigmacomputing\.com''']
+
 # Databricks OAuth client secrets start with "dose".
 [[rules]]
 id = "databricks-oauth-secret"

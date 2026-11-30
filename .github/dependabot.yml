@@ -1,0 +1,52 @@
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 3
+
+  - package-ecosystem: "pip"
+    directory: "/excel-migration-skills/excel-to-sigma"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 3
+
+  - package-ecosystem: "npm"
+    directories:
+      - "/claude-desktop-view-workbooks"
+      - "/embed-sdk-react"
+      - "/embed-sdk-react/docs/basic-examples"
+      - "/embed-sdk-react/packages/embed-sdk"
+      - "/embed-sdk-react/packages/react-embed-sdk"
+      - "/embed-sdk-react/tooling/eslint-config"
+      - "/embed-sdk-react/tooling/typescript-config"
+      - "/embedding_jwt/jwt"
+      - "/embedding_qs_series_2"
+      - "/embedding_qs_series_2/public/databricks_oauth"
+      - "/embedding_qs_series_2_api_use_cases"
+      - "/embedding_salesforce"
+      - "/embedding_signed_url/link_sharing"
+      - "/embedding_signed_url/signed_url"
+      - "/layout_composer"
+      - "/plugin_d3-sunburst"
+      - "/plugin_dashboard_builder"
+      - "/plugin_highchart_candlestick_sigma_data"
+      - "/plugin_highchart_candlestick_simple"
+      - "/plugin_highchart_gantt"
+      - "/plugin_highchart_waterfall"
+      - "/plugin_use_cases"
+      - "/recipe-portal"
+      - "/sigma-api-recipes"
+      - "/sigma-embed-sharepoint"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 3
+    groups:
+      npm-updates:
+        patterns:
+          - "*"
+    open-pull-requests-limit: 5
