@@ -29,7 +29,7 @@
     "@microsoft/eslint-plugin-spfx": "1.24.2",
     "@microsoft/eslint-config-spfx": "1.24.2",
     "@microsoft/sp-build-web": "1.24.2",
-    "@types/webpack-env": "~1.15.2",
+    "@types/webpack-env": "~1.18.8",
     "ajv": "^6.12.5",
     "eslint": "8.57.1",
     "gulp": "4.0.2",
